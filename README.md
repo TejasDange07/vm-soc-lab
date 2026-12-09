@@ -35,4 +35,4 @@ across NetAlertX and the Grafana inventory panel.
 - Resolved Wazuh Indexer credential and permission errors while keeping TLS verification enabled.
 - Rebuilt Grafana panels and verified that saved queries returned fresh lab data.
 
-The verified build covers Wazuh, NetAlertX, and Grafana. Airia was deferred.
+The verified build covers Wazuh, NetAlertX, and Grafana.
